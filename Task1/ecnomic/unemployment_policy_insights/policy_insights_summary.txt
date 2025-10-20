@@ -1,0 +1,27 @@
+UNEMPLOYMENT POLICY INSIGHTS SUMMARY
+====================================
+
+Highest average unemployment region: Tripura (28.35%)
+Lowest average unemployment region: Meghalaya (4.80%)
+
+Rural vs Urban Unemployment:
+area
+Urban    13.166614
+Rural    10.324791
+Name: estimated_unemployment_rate_(%), dtype: float64
+
+Correlation between unemployment and labour participation: 0.00
+
+YEARLY UNEMPLOYMENT TREND:
+year
+2019     9.399047
+2020    15.101581
+Name: estimated_unemployment_rate_(%), dtype: float64
+
+POLICY RECOMMENDATIONS:
+1. Targeted Job Creation in high-unemployment regions.
+2. Focused Skill Development Programs.
+3. Rural Employment and MSME Incentives.
+4. Encourage Female Labour Participation.
+5. Monitor Post-COVID Unemployment Recovery.
+6. Learn from successful low-unemployment states.
